@@ -1,0 +1,59 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    text-decoration: none;
+
+}
+
+a{
+    text-decoration: none;
+    color: #1b1b1b;
+    transition: all 0.2s;
+}
+
+.logo{
+    width: 4%;
+}
+
+
+a:hover{
+    color: rgb(86 252 108);
+}
+
+.container, header{
+    padding: 20px 5%;
+}
+
+header{
+    background-color: rgb(84 165 76);
+    gap: 15px;
+    display: flex;
+    align-items: center;
+    font-color: white;
+
+}
+
+/*TODO: Переименовать класс .header */
+.header {
+    color: white;
+}
+
+
+.project{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+
+    grid-column-gap: 10%;
+    grid-row-gap: 15%;
+    align-items: center;
+    margin-top: 40px;
+    padding-bottom: 40px;
+    border-bottom: solid 1px rgb(165, 165, 165);
+}
+
+.prj_name{
+    display: flex;
+    font-weight: bold;
+}

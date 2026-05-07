@@ -1,0 +1,21 @@
+from django.contrib import admin
+from .models import ContactPerson, PlacingPerson, ProjectStatus, Area, Tag, TypeOfEvent, FormatOfEvent, EventLocation, CompanyContact, Project, Sponsor, Event, Role, ProjectActivities, ProjectTag, ProjectAreas, Member, Membership
+
+admin.site.register(ContactPerson)
+admin.site.register(PlacingPerson)
+admin.site.register(ProjectStatus)
+admin.site.register(Area)
+admin.site.register(Tag)
+admin.site.register(TypeOfEvent)
+admin.site.register(FormatOfEvent)
+admin.site.register(EventLocation)
+admin.site.register(CompanyContact)
+admin.site.register(Project)
+admin.site.register(Sponsor)
+admin.site.register(Event)
+admin.site.register(Role)
+admin.site.register(ProjectActivities)
+admin.site.register(ProjectTag)
+admin.site.register(ProjectAreas)
+admin.site.register(Member)
+admin.site.register(Membership)

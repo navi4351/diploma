@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block title %} {{project.Name}} {% endblock title %}
+
+{% block header %}
+
+    <h2 class="container">
+        <a href="/" class="header">На главную</a>
+    </h2>
+{% endblock header %}
+
+{%block content %}
+    <div class="container">
+        <h1 class="head">{{project.Name}}</h1>
+        <div class="post-info marg">
+            <p >{{project.CreationDate}}</p>
+            <b><p >{{project.Status}}</p></b>
+        </div>
+        <p class="marg2"><b>Цель проекта: </b>{{project.Objective}}</p>
+        <p class="marg"><b>Описание проекта: </b>{{project.Description}}</p>
+
+    </div>
+{%endblock content %}

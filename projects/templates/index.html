@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+    {% block header %}
+        <img class="logo" src="/projects/static/images/logo.png">
+        <h1 class="header">Список проектов</h1>
+        <a class="header" href="createp/">Создать</a>
+    {% endblock header %}
+    {% block content %}
+    <div class="container prj">
+        {% if project.count == 0 %}
+            <p>Пока что проекты отсутствуют, но это можно легко исправить</p>
+        {% endif %}
+
+        {% if project.count > 0 %}
+            
+                {% for project in project %}
+                    <div class="project">             
+                        <a href="{% url 'projects-detail' project.id %}" class="prj_name">{{ project.Name }}</a>
+                        <p class="prj_objetive">{{ project.Objective }}</p>
+                        <p class="prj_date">{{ project.CreationDate }}</p>
+                        <p>{{ project.Status}}</p>
+                    </div>
+                {% endfor %}
+           
+        {% endif %}
+    </div>
+    {% endblock content %}

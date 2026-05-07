@@ -1,0 +1,10 @@
+*{
+    font-family: sans-serif;
+    text-decoration: none;
+    color: rgb(255, 0, 0);
+}
+
+a:hover{
+    transition: 0.2s;
+    color: brown;
+}

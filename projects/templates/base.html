@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Default title{% endblock title %}</title>
+    {% load static %}
+    <link rel='stylesheet' href="{% static 'css/style-index.css' %}">
+    <link rel='stylesheet' href="{% static 'css/style-detail.css' %}">
+</head>
+<header>{% block header %}{% endblock header %}</header>
+<body>{% block content%}{% endblock content %}
+</body>
+<footer>{% block footer %}{% endblock footer %}</footer>
+</html>
